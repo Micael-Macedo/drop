@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropzone Nativo para Múltiplas Imagens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Upload de Múltiplas Imagens</h1>
+            <p class="subtitle">Arraste e solte ou selecione as imagens</p>
+        </header>
+        
+        <div class="upload-container">
+            <div class="dropzone" id="dropzone">
+                <i>📁</i>
+                <p>Arraste e solte suas imagens aqui</p>
+                <span class="browse-btn" id="browse-btn">Procurar Imagens</span>
+                <input type="file" class="file-input" id="file-input" multiple accept="image/*">
+            </div>
+            
+            <div class="preview-container">
+                <div class="preview-title">
+                    <span>Imagens Selecionadas: <span id="count">0</span></span>
+                    <button class="clear-all" id="clear-all">Limpar Tudo</button>
+                </div>
+                <div class="preview-grid" id="preview-grid"></div>
+            </div>
+            
+            <button class="upload-btn" id="upload-btn" disabled>Fazer Upload das Imagens</button>
+            <div class="status" id="status"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
